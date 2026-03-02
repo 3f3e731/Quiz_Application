@@ -1,0 +1,493 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* ===== GLOBAL RESET ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    /* box-sizing: border-box; */
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+}
+
+
+.questions input[type="radio"] {
+    display: none;
+}
+
+ol {
+    padding-left: 22px;
+    margin-bottom: 35px;
+}
+
+ol li {
+    font-size: 16.5px;
+    line-height: 1.7;
+    margin-bottom: 14px;
+    opacity: 0.9;
+}
+
+/* Hover Effect */
+ol li:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* ===== CUSTOM RADIO CIRCLE ===== */
+.check {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #bbb;
+    border-radius: 50%;
+    transition: 0.2s ease;
+    flex-shrink: 0;
+}
+
+/* Selected Circle */
+.check {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    margin-right: 15px;
+    transition: 0.3s ease;
+}
+
+.check.checked {
+    background: #7b68ff;
+    border-color: #7b68ff;
+    box-shadow: 0 0 15px rgba(123, 104, 255, 0.7);
+}
+
+/* ===== LABEL TEXT ===== */
+label {
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+}
+
+/* ===== QUESTION HEADING ===== */
+/* .questions {
+    width: 100%;
+    max-width: 750px;
+    margin: 0;
+    padding: 35px;
+
+    border-radius: 20px;
+
+    background: rgba(30, 20, 55, 0.85);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+
+    color: white;
+} */
+.questions {
+    width: 100%;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.questions h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    text-align: left;
+    /* 👈 force left align */
+    word-spacing: 2px;
+}
+
+.questions ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* ===== QUIZ WRAPPER LAYOUT ===== */
+
+/* ===== FULL SCREEN CENTERED QUIZ ===== */
+
+.quiz-center {
+    min-height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url("../assets/background.jpg") no-repeat center center;
+
+    background-size: cover;
+    padding: 20px;
+}
+
+.quiz-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 45px 40px;
+    border-radius: 25px;
+
+    background: rgba(30, 20, 55, 0.95);
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.quiz-logo {
+    width: 160px;
+    margin: 0 auto 25px auto;
+}
+
+
+
+/* BUTTON GRID */
+.grid {
+    margin-top: 30px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+/* PREV BUTTON */
+.prev {
+    background: #555;
+}
+
+/* NEXT BUTTON */
+.next {
+    background: linear-gradient(135deg, #7b68ff, #9f7aea);
+}
+
+.questions li {
+    position: relative;
+    margin-bottom: 18px;
+    padding: 15px 20px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    cursor: pointer;
+    transition: 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+.questions li:hover {
+    background: rgba(123, 104, 255, 0.15);
+    border-color: #7b68ff;
+    transform: translateX(5px);
+}
+
+.questions label {
+    cursor: pointer;
+    font-size: 16px;
+    flex: 1;
+}
+
+.questions {
+    animation: fadeSlide 0.5s ease;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    min-height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* 👈 vertical center */
+    padding: 20px;
+
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+        url("../assets/background.jpg") no-repeat center center;
+
+    background-size: cover;
+
+}
+
+.card {
+    width: 100%;
+    max-width: 700px;
+    padding: 50px 45px;
+    border-radius: 24px;
+
+    background: rgba(35, 25, 60, 0.85);
+    /* darker purple */
+    backdrop-filter: blur(20px);
+
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+    color: #f5f5f5;
+}
+
+.card {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.logo {
+    width: 260px;
+    margin-bottom: 40px;
+}
+
+@keyframes popIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ===== INSTRUCTIONS ===== */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+/* ===== EACH OPTION ITEM ===== */
+ul li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    margin-bottom: 14px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* ===== FORM ===== */
+#form {
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.userid {
+    width: 100%;
+    padding: 15px 18px;
+    font-size: 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    transition: 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.userid::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.userid:focus {
+    border-color: #7b68ff;
+    box-shadow: 0 0 20px rgba(123, 104, 255, 0.5);
+}
+
+/* ===== START BUTTON ===== */
+.start {
+    margin-top: 10px;
+}
+
+.btn {
+    padding: 16px 45px;
+    font-size: 16px;
+    border-radius: 40px;
+    background: linear-gradient(135deg, #7b68ff, #9f7aea);
+    color: white;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(123, 104, 255, 0.6);
+}
+
+/* ===== RESULT FULL SCREEN CENTER ===== */
+
+.result-center {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+        url("../assets/background.jpg") no-repeat center center;
+
+    background-size: cover;
+    padding: 0px;
+}
+
+/* ===== RESULT CARD ===== */
+
+.result-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 45px 40px;
+    border-radius: 25px;
+
+    background: rgba(30, 20, 55, 0.95);
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+    color: white;
+}
+
+/* ===== LOGO ===== */
+
+.result-logo {
+    width: 160px;
+    display: block;
+    margin: 0 auto 30px auto;
+}
+
+/* ===== INFO SECTION ===== */
+
+.result-info {
+    margin-bottom: 30px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.bold {
+    font-weight: 600;
+}
+
+/* ===== BUTTONS ===== */
+
+.result-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.secondary {
+    background: #444;
+}
+
+/* ===== LEADERBOARD TABLE WRAPPER ===== */
+
+.leaderboard {
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.info-row:last-child span:last-child {
+    font-size: 18px;
+}
+
+/* ===== TABLE WRAPPER ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 15px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+}
+
+/* ===== TABLE HEADER ===== */
+
+.table-header {
+    background: linear-gradient(135deg, #7b68ff, #9f7aea);
+}
+
+.table-header th {
+    padding: 14px 0px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 14px;
+    color: white;
+}
+
+/* ===== TABLE BODY ===== */
+
+.table-body td {
+    padding: 12px 10px;
+    text-align: center;
+    font-size: 14px;
+    color: #eaeaea;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ===== ROW HOVER EFFECT ===== */
+
+.table-body:hover {
+    background: rgba(123, 104, 255, 0.15);
+    transition: 0.3s ease;
+}
+
+/* ===== PASS / FAIL COLORS ===== */
+
+.table-body td:last-child {
+    font-weight: 600;
+}
+
+.table-body td:last-child:contains("Passed") {
+    color: #2aff95;
+}
+
+.table-body td:last-child:contains("Failed") {
+    color: #ff4d6d;
+}
+
+/* ===== NO DATA ROW ===== */
+
+tbody tr td[colspan="4"] {
+    padding: 20px;
+    color: #ccc;
+    text-align: center;
+}
+
+/* ===== RESPONSIVE TABLE ===== */
+
+@media (max-width: 600px) {
+    table {
+        font-size: 12px;
+    }
+
+    .table-header th,
+    .table-body td {
+        padding: 8px 6px;
+    }
+}
