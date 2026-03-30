@@ -218,6 +218,9 @@ VITE_SERVER_HOSTNAME
 
 Mridul Dhakad  
 GitHub: https://github.com/3f3e731  
+Gantavya B
+GitHub: https://github.com/bgantavya  
+
 
 ---
 
@@ -228,9 +231,3 @@ GitHub: https://github.com/3f3e731
 - ⏱️ Timer Based Quiz
 - 📊 Analytics Dashboard
 - 🎨 UI Enhancements
-
----
-
-## 📜 License
-
-This project is open-source and available under the MIT License.
